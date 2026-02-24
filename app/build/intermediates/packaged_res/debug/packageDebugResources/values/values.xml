@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F4F6F8</color>
+    <color name="dark">#0E5E55</color>
+    <color name="expense_red">#E53935</color>
+    <color name="primary">#1FAF8F</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Uangku</string>
+    <style name="Theme.Uangku" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
